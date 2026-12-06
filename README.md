@@ -103,6 +103,7 @@ This repository documents my progress, lessons, exercises, mistakes, and improve
 | Week 02 Test 02 | Datacenter Security System | ✅ |
 | Week 03 Test 01 | Server Authentication System | ✅ |
 | Week 03 Test 02 | Datacenter Security Monitor | ✅ |
+| Bonus 01 | Datacenter Backup Monitor | ✅ |
 
 The server monitoring, authentication, and security exercises are educational simulations rather than production-ready security tools.
 

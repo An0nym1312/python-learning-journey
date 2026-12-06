@@ -103,6 +103,7 @@ Dieses Repository dokumentiert meinen Lernfortschritt, meine Lektionen, Übungen
 | Wochentest 02 – Aufgabe 2 | Datacenter Security System | ✅ |
 | Wochentest 03 – Aufgabe 1 | Server Authentication System | ✅ |
 | Wochentest 03 – Aufgabe 2 | Datacenter Security Monitor | ✅ |
+| Bonus 01 | Datacenter Backup Monitor | ✅ |
 
 Die Übungen zur Serverüberwachung, Authentifizierung und Sicherheit sind Lernsimulationen und keine produktionsreifen Sicherheitswerkzeuge.
 
