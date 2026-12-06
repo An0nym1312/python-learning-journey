@@ -1,4 +1,3 @@
-
 # 🐍 Python Learning Journey
 
 **Language:** English | [Deutsch](README.de.md)
@@ -42,6 +41,41 @@ This repository documents my progress, lessons, exercises, mistakes, and improve
 - [x] Independent practice exercises
 - [x] Review and comprehension questions
 
+### Week 03 – Loops and Program Flow
+
+**Status:** ✅ Completed
+
+- [x] Lesson 06 – `while` loops, counters, and infinite loops
+- [x] Lesson 07 – Limited `while` loops and attempt limits
+- [x] Lesson 08 – `for` loops and `range()`
+- [x] Lesson 09 – `break` and `continue`
+- [x] Incrementing and decrementing variables
+- [x] Combining loops with conditional statements
+- [x] Managing multiple counters
+- [x] Controlling program execution
+- [x] Using Boolean variables to track program state
+- [x] ANSI escape codes for colored terminal output (optional)
+- [x] Weekly test 03
+- [x] Post-test corrections
+- [x] Independent practice exercises
+- [x] Review and comprehension questions
+
+### Week 04 – Consolidation and Debugging
+
+**Status:** 📅 Planned
+
+- [ ] Reinforce `while` and `for` loops
+- [ ] Practice loop conditions and boundaries
+- [ ] Improve counter management
+- [ ] Reinforce `break` and `continue`
+- [ ] Improve the understanding of instruction order
+- [ ] Trace program execution step by step
+- [ ] Practice systematic debugging
+- [ ] Combine previously learned concepts
+- [ ] Weekly test 04
+- [ ] Independent practice exercises
+- [ ] Review and comprehension questions
+
 ## 💻 Exercises
 
 | Exercise | Description | Status |
@@ -55,10 +89,22 @@ This repository documents my progress, lessons, exercises, mistakes, and improve
 | 07 | Server Health Monitor | ✅ |
 | 08 | Server Access Control | ✅ |
 | 09 | Server Maintenance Control | ✅ |
+| 10 | Server Backup Control | ✅ |
+| 11 | Server Login System | ✅ |
+| 12 | Server Restart Countdown | ✅ |
+| 13 | Server PIN Control | ✅ |
+| 14 | Server Connection Monitor | ✅ |
+| 15 | Datacenter CPU Monitor | ✅ |
+| 16 | Server Rack Monitor | ✅ |
+| 17 | Server Security Scan | ✅ |
 | Week 01 Test 01 | User profile | ✅ |
 | Week 01 Test 02 | IT hardware cost calculator | ✅ |
 | Week 02 Test 01 | IT Hardware Budget Calculator | ✅ |
 | Week 02 Test 02 | Datacenter Security System | ✅ |
+| Week 03 Test 01 | Server Authentication System | ✅ |
+| Week 03 Test 02 | Datacenter Security Monitor | ✅ |
+
+The server monitoring, authentication, and security exercises are educational simulations rather than production-ready security tools.
 
 ## 📊 Weekly Test Results
 
@@ -66,9 +112,24 @@ This repository documents my progress, lessons, exercises, mistakes, and improve
 |---|---:|---:|---|
 | Week 01 | 18/20 | 90% | 2+ (Good) |
 | Week 02 | 19/20 | 95% | 1 (Very Good) |
-| **Overall** | **37/40** | **92.5%** | |
+| Week 03 | 15/20 | 75% | 3 (Satisfactory) |
+| **Overall** | **52/60** | **86.67%** | |
 
 Test results reflect the originally submitted solutions. Mistakes are reviewed and corrected afterwards.
+
+### Post-Test Corrections – Week 03
+
+| Exercise | Original Score | Corrected Score |
+|---|---:|---:|
+| Server Authentication System | 7/10 | 10/10 |
+| Datacenter Security Monitor | 8/10 | 10/10 |
+| **Total** | **15/20** | **20/20** |
+
+Both programs were corrected after the test.
+
+The corrected authentication system passed all five practical test cases. The corrected monitoring system was verified through code analysis.
+
+Post-test corrections demonstrate learning progress but do not change the original test results.
 
 ## 🌱 Personal Learning Progress
 
@@ -88,6 +149,34 @@ Test results reflect the originally submitted solutions. Mistakes are reviewed a
 - Identified and corrected logical errors
 - Identified logical negation with `not` as an area for further practice
 
+### Week 03
+
+- Understood and implemented `while` and `for` loops
+- Learned how to limit repeated login attempts
+- Understood the difference between loop variables and independent counters
+- Learned how to use `range()` with different start values, stop values, and step sizes
+- Used `break` to terminate loops
+- Used `continue` to skip individual iterations
+- Improved my understanding of logical negation with `not`
+- Used Boolean variables to track successful operations
+- Added colored terminal output using ANSI escape codes
+- Identified logical errors involving loop boundaries and instruction order
+- Developed my own working solution during the post-test corrections
+- Identified counter management and complex program flow as areas for further practice
+
+Although the third weekly test was more challenging, I continued working on my mistakes until both corrected programs fulfilled all requirements.
+
+This week demonstrated the importance of persistence, systematic debugging, and understanding program execution rather than simply copying working solutions.
+
+### Current Areas for Improvement
+
+- Managing loop boundaries and avoiding off-by-one errors
+- Positioning counter increments correctly
+- Understanding the exact order of program execution
+- Combining multiple programming concepts
+- Tracing variable values throughout a program
+- Testing different execution paths and boundary conditions
+
 ## 🔧 Git and Version Control
 
 Git commands learned so far:
@@ -105,6 +194,10 @@ Git commands learned so far:
 
 During Week 02, I successfully resolved a divergence between the local and remote branches using `git fetch` and `git rebase`.
 
+During Week 03, I continued practicing the regular Git workflow and learned to identify and correct command-line mistakes.
+
+All completed lessons and exercises are regularly committed and pushed to GitHub.
+
 ## 🛠️ Development Environment
 
 - Python 3.13
@@ -119,21 +212,66 @@ During Week 02, I successfully resolved a divergence between the local and remot
 
 - [x] Week 01 – Python fundamentals
 - [x] Week 02 – Conditional statements and logical operators
-- [ ] Week 03 – Further Python fundamentals
-- [ ] Loops
+- [x] Week 03 – Loops and program flow
+- [x] Basic `while` and `for` loops
+- [x] `break` and `continue`
+- [ ] Week 04 – Consolidation and debugging
+- [ ] Advanced practice with loops and counters
 - [ ] Lists and other data structures
 - [ ] Functions
+- [ ] Modules and libraries
+- [ ] Python package management and virtual environments
 - [ ] Error handling
 - [ ] Reading and writing files
+- [ ] First practical IT project – Hydration Reminder
+- [ ] Networking fundamentals with Python
+- [ ] Encoding, hashing, and encryption fundamentals
 - [ ] More advanced Python concepts
-- [ ] First practical IT project
 - [ ] First cybersecurity-related project
+
+## 💡 Planned Projects
+
+### Hydration Reminder
+
+**Status:** 📅 Planned
+
+A personal application designed to provide regular reminders to drink water while studying, programming, or working on IT projects.
+
+The application is intended to run locally on Windows and Linux.
+
+#### Planned Version 0.1 – Terminal Application
+
+- [ ] Configurable reminder intervals
+- [ ] Terminal-based reminders
+- [ ] Basic water intake tracking
+
+#### Planned Version 0.2 – Desktop Integration
+
+- [ ] Desktop notifications
+- [ ] Local data storage
+- [ ] Background operation
+
+#### Planned Version 1.0 – Desktop Application
+
+- [ ] Graphical user interface
+- [ ] Configurable settings
+- [ ] Individual daily water intake goals
+- [ ] Daily intake statistics
+- [ ] Optional automatic startup
+- [ ] Windows and Linux compatibility
+- [ ] Offline functionality
+
+Development will begin once the necessary Python fundamentals have been learned.
 
 ## 📝 Learning Approach
 
 I learn Python through short, consistent sessions, independent programming exercises, weekly tests, and regular reviews.
 
 The goal is not just to make programs work, but to understand how and why they work.
+
+Mistakes are treated as opportunities to identify gaps in my understanding and improve my programming skills.
+
+The learning roadmap is adjusted according to my actual progress rather than following a fixed deadline.
 
 ### Weekly Learning Schedule
 
