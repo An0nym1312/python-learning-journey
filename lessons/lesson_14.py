@@ -1,7 +1,4 @@
-
-# ==========================================
 # Lesson 14 - Introduction to Lists
-# ==========================================
 
 # - - - Creating a list
 # A list stores multiple values in one variable.
