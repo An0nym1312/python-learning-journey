@@ -89,19 +89,60 @@ This repository documents my progress, lessons, exercises, mistakes, and improve
 
 The additional Sunday comprehension questions were skipped on this occasion.
 
-### Week 05 – Introduction to Lists
+### Week 05 – Lists and Terminal Formatting
+
+**Status:** ✅ Completed
+
+- [x] Lesson 14 – Introduction to Lists
+- [x] Lesson 15 – Modifying Lists
+- [x] Lesson 16 – ANSI Escape Codes
+- [x] Store multiple values in a list
+- [x] Create empty and populated lists
+- [x] Access individual list elements
+- [x] Understand zero-based indexing
+- [x] Use positive and negative indices
+- [x] Determine list length using `len()`
+- [x] Replace existing list elements
+- [x] Add elements using `.append()`
+- [x] Remove elements using `.remove()`
+- [x] Understand how removing elements affects indices
+- [x] Validate list indices dynamically
+- [x] Reinforce arithmetic assignment operators `+=`, `-=`, `*=`, `/=`
+- [x] Populate lists using previously learned loops
+- [x] Combine lists with counters and Boolean flags
+- [x] Understand ANSI escape sequences
+- [x] Use normal and bright foreground colors
+- [x] Use normal and bright background colors
+- [x] Apply terminal text formatting
+- [x] Combine ANSI formatting parameters
+- [x] Define reusable formatting constants
+- [x] Create semantic terminal status styles
+- [x] Reset terminal formatting correctly
+- [x] Independent research into `import time` and `time.sleep()`
+- [x] Independent practice exercises
+- [x] Weekly test 05
+- [x] Post-test corrections
+- [x] Weekly documentation
+
+The learning schedule was adjusted during this week to accommodate preparation for the CCNA 1 theory exam, which I passed with a score of 90%.
+
+The planned introduction to direct list iteration was postponed until Week 06.
+
+The additional Sunday comprehension questions were skipped in favor of completing the weekly test, reviewing mistakes, and updating the documentation.
+
+### Week 06 – Lists and Loops
 
 **Status:** 📅 Planned
 
-- [ ] Lesson 14 – Introduction to lists
-- [ ] Store multiple values in a data structure
-- [ ] Access individual list elements
-- [ ] Modify list elements
-- [ ] Add and remove elements
-- [ ] Combine lists with loops
-- [ ] Combine previously learned concepts with lists
+- [ ] Lesson 17 – Direct iteration over lists
+- [ ] Reinforce list indexing and index boundaries
+- [ ] Combine lists with loops more confidently
+- [ ] Process individual list elements
+- [ ] Reinforce dynamic list management
+- [ ] Reduce unnecessary counters and redundant instructions
+- [ ] Combine lists with previously learned programming concepts
 - [ ] Independent practice exercises
-- [ ] Weekly test 05
+- [ ] Weekly test 06
 - [ ] Review and comprehension questions
 
 The planned topics will be adjusted according to my actual learning progress.
@@ -135,6 +176,11 @@ The planned topics will be adjusted according to my actual learning progress.
 | 23 | Datacenter Security Audit | ✅ |
 | 24 | Server Connection Check | ✅ |
 | 25 | First Refactoring – Server Connection Check | ✅ |
+| 26 | Network Device Health Check | ✅ |
+| 27 | Server Inventory System | ✅ |
+| 28 | Network Device Inventory | ✅ |
+| 29 | Server Inventory Management | ✅ |
+| 30 | Cybersecurity Terminal Dashboard | ✅ |
 | Week 01 Test 01 | User profile | ✅ |
 | Week 01 Test 02 | IT hardware cost calculator | ✅ |
 | Week 02 Test 01 | IT Hardware Budget Calculator | ✅ |
@@ -143,6 +189,8 @@ The planned topics will be adjusted according to my actual learning progress.
 | Week 03 Test 02 | Datacenter Security Monitor | ✅ |
 | Week 04 Test 01 | Server Authentication System | ✅ |
 | Week 04 Test 02 | Datacenter Security Audit | ✅ |
+| Week 05 Test 01 | Network Asset Management | ✅ |
+| Week 05 Test 02 | Datacenter Security Monitor | ✅ |
 | Bonus 01 | Datacenter Backup Monitor | ✅ |
 | Bonus 02 | Character Counter | ✅ |
 
@@ -150,13 +198,13 @@ The planned topics will be adjusted according to my actual learning progress.
 
 | Category | Count |
 |---|---:|
-| Completed learning weeks | 4 |
-| Completed lessons | 13 |
-| Regular exercises | 25 |
-| Weekly tests | 4 |
-| Weekly test tasks | 8 |
+| Completed learning weeks | 5 |
+| Completed lessons | 16 |
+| Regular exercises | 30 |
+| Weekly tests | 5 |
+| Weekly test tasks | 10 |
 | Bonus programs | 2 |
-| **Total exercise, test, and bonus tasks** | **35** |
+| **Total exercise, test, and bonus tasks** | **42** |
 
 The server monitoring, authentication, and security exercises are educational simulations rather than production-ready security tools.
 
@@ -168,7 +216,8 @@ The server monitoring, authentication, and security exercises are educational si
 | Week 02 | 19/20 | 95% | 1 (Very Good) |
 | Week 03 | 15/20 | 75% | 3 (Satisfactory) |
 | Week 04 | 20/20 | 100% | 1 (Very Good) |
-| **Overall** | **72/80** | **90%** | |
+| Week 05 | 19/20 | 95% | 1 (Very Good) |
+| **Overall** | **91/100** | **91%** | |
 
 Test results reflect the originally submitted solutions. Mistakes are reviewed and corrected afterwards.
 
@@ -203,6 +252,70 @@ An additional edge case was tested in the Datacenter Security Audit, where all s
 Compared to Week 03, the original test result improved by five points, equivalent to 25 percentage points.
 
 This was the first weekly test in which I achieved a perfect score.
+
+### Test Achievement and Post-Test Corrections – Week 05
+
+| Exercise | Original Score | Corrected Score |
+|---|---:|---:|
+| Network Asset Management | 9/10 | 10/10 |
+| Datacenter Security Monitor | 10/10 | 10/10 |
+| **Total** | **19/20** | **20/20** |
+
+**Official result:** 95% – German grade 1 (Very Good).
+
+#### Task 01 – Network Asset Management
+
+The first task focused on creating, modifying, and accessing lists dynamically.
+
+The original implementation fulfilled nine out of ten requirements. An incorrect upper index boundary caused an `IndexError` when the entered index was equal to the list length.
+
+During the post-test review, I identified and corrected the boundary conditions.
+
+The corrected implementation also included additional functionality beyond the original test requirements:
+
+- Repeated validation of invalid list indices
+- Repeated validation of empty device names
+- Independent validation of both device inputs
+- Adding device names only after successful validation
+- Reusable ANSI formatting constants
+- Colored success and error messages
+- Delayed terminal messages using `time.sleep()`
+
+The corrected program was verified through three practical regression test runs:
+
+| Test | Result |
+|---|---|
+| Normal device registration and valid index | Passed |
+| Invalid index followed by a valid index | Passed |
+| Multiple empty device inputs followed by valid names | Passed |
+
+All three submitted regression test runs completed successfully.
+
+Repeated invalid index entries and access to index zero were additionally verified through source code analysis.
+
+The input validation currently assumes integer index inputs. Non-numeric input and whitespace-only device names are not yet handled.
+
+#### Task 02 – Datacenter Security Monitor
+
+The second task combined lists with previously learned loops, counters, conditional statements, and Boolean flags.
+
+The program stores every queried server name in a list, evaluates its status, and terminates the scan immediately when a critical security condition is detected.
+
+The following test cases were completed successfully:
+
+| Test | Queried | Online | Maintenance | Critical | Result |
+|---|---:|---:|---:|---:|---|
+| Normal operation | 3 | 3 | 0 | 0 | Passed |
+| Maintenance operation | 4 | 2 | 2 | 0 | Passed |
+| Critical security condition | 3 | 1 | 1 | 1 | Passed |
+
+The second task received a perfect score of 10/10 without corrections to the program logic.
+
+All counter increments, list operations, Boolean flags, and loop control statements were implemented correctly.
+
+ANSI formatting was used voluntarily and was not part of the official test assessment. The formatting sequences were reviewed through source code analysis because the submitted terminal output was plain text.
+
+The corrected overall result of 20/20 demonstrates further learning progress but does not replace the original score of 19/20.
 
 ## 🌱 Personal Learning Progress
 
@@ -269,10 +382,51 @@ The improvement from 75% to 100% in the weekly test demonstrates the effectivene
 
 I also learned that functional code alone is not enough. Readability, maintainability, meaningful comments, and systematic testing are equally important aspects of software development.
 
+### Week 05
+
+- Learned how to store multiple values in a single list
+- Understood zero-based indexing
+- Accessed list elements using positive and negative indices
+- Used `len()` to determine the current size of a list
+- Replaced existing list elements
+- Added and removed list elements dynamically
+- Understood how list modifications affect element indices
+- Identified and corrected invalid index boundaries
+- Improved my understanding of off-by-one errors
+- Combined list operations with loops and conditional statements
+- Stored user input dynamically during program execution
+- Used arithmetic assignment operators more confidently
+- Reinforced the correct placement of counters
+- Used Boolean flags and logical negation independently
+- Implemented repeated input validation using `while` loops
+- Learned how to use ANSI foreground and background colors
+- Applied bold, italic, and underlined terminal formatting
+- Defined reusable formatting constants and semantic status styles
+- Understood why terminal formatting must be reset
+- Independently researched the Python standard library's `time` module
+- Used `time.sleep()` to introduce controlled delays
+- Achieved a perfect score in the second task of the weekly test
+- Increased my overall official test performance from 90% to 91%
+
+This week marked an important transition from working primarily with individual variables to managing multiple values through data structures.
+
+Lists made it possible to retain information throughout program execution rather than repeatedly overwriting a single variable.
+
+The first weekly test task demonstrated that understanding list boundaries is essential when accessing elements dynamically.
+
+Instead of accepting the initial error, I reviewed the program logic, corrected the index validation, and improved the handling of repeated invalid inputs.
+
+The second task demonstrated that I can successfully combine newly learned concepts with previously established programming fundamentals.
+
+I also began independently researching additional Python functionality. My first exploration of the `time` module introduced me to the possibilities offered by Python's standard library.
+
+Another important lesson was learning to balance additional features with the actual requirements of a programming task. Optional functionality can improve a program, but the core requirements should always be implemented and tested first.
+
 ### Current Areas for Improvement
 
 - Continue checking loop boundaries carefully
 - Avoid off-by-one errors
+- Distinguish list length from the highest valid index
 - Position counter increments deliberately
 - Trace more complex program execution paths
 - Combine multiple programming concepts
@@ -280,9 +434,15 @@ I also learned that functional code alone is not enough. Readability, maintainab
 - Use meaningful and unambiguous variable names
 - Check all references after renaming variables
 - Keep comments focused on relevant information
+- Identify and remove redundant counters
 - Learn how to process user input more robustly
+- Prioritize core functionality before optional features
+- Balance terminal formatting with code readability
+- Develop a better understanding of Python modules and libraries
 
-The previously learned fundamentals have been significantly reinforced. The next planned step is an introduction to lists and other data structures.
+The fundamentals of lists have now been introduced successfully.
+
+The next planned step is direct iteration over lists and more advanced combinations of lists, loops, and conditional statements.
 
 ## 🔧 Git and Version Control
 
@@ -298,6 +458,8 @@ Git commands learned so far:
 | `git fetch` | Retrieve changes from a remote repository |
 | `git log` | Display the commit history |
 | `git rebase` | Reapply local commits onto a different base |
+| `git log -- <file>` | Display the commit history of a specific file |
+| `git show <commit>:<file>` | Inspect a file from a specific commit |
 
 During Week 02, I successfully resolved a divergence between the local and remote branches using `git fetch` and `git rebase`.
 
@@ -310,6 +472,30 @@ git push origin main
 ```
 
 Here, `origin` identifies the remote repository, while `main` identifies the branch.
+
+### Repository Maintenance – Week 05
+
+During Week 05, I discovered that `exercises/exercise_02.py` was empty.
+
+I investigated the file history using:
+
+```bash
+git log --oneline -- exercises/exercise_02.py
+```
+
+I then inspected the historical file content using:
+
+```bash
+git show 5271af7:exercises/exercise_02.py
+```
+
+The investigation confirmed that the file had already been empty in its original commit.
+
+I recovered the original source code from my previous learning documentation and restored the exercise without modifying its original programming style.
+
+The restoration was recorded in a separate commit.
+
+This experience demonstrated how Git history can be used to investigate missing content and understand previous repository changes.
 
 All completed lessons and exercises are regularly committed and pushed to GitHub.
 
@@ -336,8 +522,17 @@ All completed lessons and exercises are regularly committed and pushed to GitHub
 - [x] Boolean flags and program states
 - [x] Clean code and PEP 8 fundamentals
 - [x] First refactoring and regression tests
-- [ ] Week 05 – Introduction to lists
-- [ ] Lists and other data structures
+- [x] Week 05 – Lists and terminal formatting
+- [x] Basic list creation and indexing
+- [x] Dynamic list modification
+- [x] Adding and removing list elements
+- [x] Arithmetic assignment operators
+- [x] ANSI terminal colors and formatting
+- [x] First independent exploration of the `time` module
+- [ ] Week 06 – Lists and loops
+- [ ] Direct iteration over lists
+- [ ] More advanced list operations
+- [ ] Additional data structures
 - [ ] Functions
 - [ ] Modules and libraries
 - [ ] Python package management and virtual environments
@@ -383,6 +578,8 @@ The application is intended to run locally on Windows and Linux.
 
 Development will begin once the necessary Python fundamentals have been learned.
 
+The independent exploration of `time.sleep()` during Week 05 provided a first introduction to time-based program execution, which may become useful during the development of this project.
+
 ## 📝 Learning Approach
 
 I learn Python through short, consistent sessions, independent programming exercises, weekly tests, and regular reviews.
@@ -403,6 +600,32 @@ Recall exercises at the beginning of a lesson and weekly tests must still be com
 
 The goal is to learn programming rather than repeatedly typing code that has already been understood.
 
+### ANSI Formatting Reference
+
+Starting in Week 05, the ANSI formatting reference contained in `lessons/lesson_16.py` may also be consulted during weekly tests.
+
+This exception applies exclusively to terminal colors, formatting sequences, and their reference definitions.
+
+Existing program logic, algorithms, and solutions from previous exercises must not be copied during tests.
+
+Terminal formatting is optional unless explicitly included in the requirements of a particular task.
+
+ANSI formatting was not included in the official assessment of Weekly Test 05.
+
+The purpose of this exception is to focus on programming logic and problem-solving rather than memorizing terminal formatting codes.
+
+### Practical Testing
+
+Starting with Weekly Test 04, one to three predefined test cases are provided with each weekly test task.
+
+These test cases describe the required inputs and expected program behavior without providing implementation details.
+
+Additional test cases may be used to investigate boundary conditions and verify program behavior.
+
+Official test results are recorded before post-test corrections.
+
+Corrected results are documented separately to demonstrate learning progress.
+
 ### Weekly Learning Schedule
 
 | Day | Learning Activity |
@@ -416,6 +639,8 @@ The goal is to learn programming rather than repeatedly typing code that has alr
 | Sunday | Comprehension questions, review, and documentation |
 
 An additional Git learning session takes place on one Sunday each month.
+
+The schedule may be adjusted when necessary without introducing unnecessary catch-up sessions or additional workload.
 
 ---
 
